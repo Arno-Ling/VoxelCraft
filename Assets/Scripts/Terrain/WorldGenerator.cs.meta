@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 1d5bc12ccfa1b3a4e92e12e801fdc9be
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - grassBlock: {fileID: 11400000, guid: e8562a59beaca2f4591ff4a367b4cdeb, type: 2}
+  - dirtBlock: {fileID: 11400000, guid: 11cb365d6b27f884282260cbf598ae78, type: 2}
+  - stoneBlock: {fileID: 11400000, guid: 4aeba13a300728d40b3a7e42aa519683, type: 2}
+  - airBlock: {fileID: 11400000, guid: f6c5c333c6bf12141853835434b60f3f, type: 2}
+  - chunkPrefab: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
